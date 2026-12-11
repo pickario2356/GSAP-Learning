@@ -10,7 +10,7 @@
 //   rotate: 760,
 //   scrollTrigger: {
 //     trigger: "#page2 #box",
-//     scroll: "body",
+//     scroller: "body",
 //     markers: true,
 //     start: "top 60%",
 //     end: "top 20%",
@@ -26,8 +26,8 @@ gsap.to("#page2 h1", {
     scroll: "body",
     markers: true,
     start: "top 0",
-    end:"top -100%",
-    scrub:true,
-    pin:true,
+    end: "top -100%",
+    scrub: true,
+    pin: true,
   },
 });
