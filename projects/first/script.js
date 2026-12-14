@@ -6,6 +6,7 @@ main.addEventListener("mousemove", function (dets) {
   gsap.to(cursor, {
     x: dets.x,
     y: dets.y,
-    duration: 0.5,
+    duration: 1.5,
+    ease: "elastic.out(1.2,0.3)",
   });
 });
