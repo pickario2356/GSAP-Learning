@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    system-ui,
+    Segoe UI,
+    Roboto,
+    sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: #111;
+}
+#page1,
+#page2,
+#page3 {
+  height: 100vh;
+  width: 100%;
+}
+.move {
+  display: flex;
+  overflow-x: hidden;
+}
+.marque {
+  background-color: #e2fb4a;
+  display: flex;
+  align-items: center;
+  gap: 5vw;
+  flex-shrink: 0;
+  padding: 0 3vw;
+  /* transform: translateX(-100%); */
+}
+.marque h1 {
+  font-size: 4rem;
+  /* line-height: 4rem; */
+  font-weight: 600;
+  padding: 0 0 2vw;
+}
+.marque img {
+  height: 10vw;
+}
