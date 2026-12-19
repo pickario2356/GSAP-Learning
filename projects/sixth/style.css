@@ -97,6 +97,23 @@ nav h4 {
 .center-part2 img {
   height: 100%;
   /* width: 100%; */
+  /* width: 100%; */
   position: absolute;
   right: 0;
+}
+
+.section1bottom {
+  background-color: red;
+  height: 40vh;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 10px 0;
+}
+
+.section1bottom img {
+  height: 60px;
+  /* width: auto; */
 }
